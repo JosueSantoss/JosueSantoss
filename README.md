@@ -1,3 +1,36 @@
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=venom&color=gradient&customColorList=9,17,24&height=280&section=header&text=Josué Kahuã Santos&fontSize=70&fontColor=00FFFF&animation=twinkling&fontAlignY=42&desc=Final-year Computer and Informatics Engineering student&descSize=22&descFontColor=FF00FF&descAlignY=63" width="100%"/>
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=18&pause=1000&color=00FFFF&center=true&vCenter=true&width=600&lines=Building things on the internet;Building+Building a temperature monitoring system;Learning+C++" alt="Typing SVG"/>
+<br/>
+<img src="https://user-images.githubusercontent.com/74038190/212284158-e840e285-664b-44d7-b79b-e264b5e54825.gif" width="400"/>
+</div>
+
+## ⌨️ About Me
+
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=600&size=24&duration=2500&pause=1000&color=58A6FF&center=true&vCenter=true&width=850&lines=Final-year%20Computer%20and%20Informatics%20Engineering%20student%20%3BBuilding%20things%20on%20the%20internet%3BBuilding%20Building%20a%20temperature%20monitoring%20system" alt="Typing SVG" />
+  </a>
+</p>
+
+## 🔧 Arsenal
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=C,C++,Python,Java,Assembly&perline=8&theme=dark"/>
+</p>
+
+## 🤝 Connect with me
+
+<p align="center">
+    
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/JosueSantoss)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/inkedin.com/in/josuesantos)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/@Jchutz)
+[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:josue.kahua@gmail.com)
+[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/@TCHUTZ)
+[![Spotify](https://img.shields.io/badge/Spotify-1DB954?style=for-the-badge&logo=spotify&logoColor=white)](https://open.spotify.com/user/Jtchutz)
+</p>
+
 Hi, I'm Josué Santos! 👋
 
 Computer Engineering Student | Software Development | Embedded Systems | Technology Enthusiast
@@ -166,5 +199,5 @@ Whether it's software engineering, embedded development, or innovative technolog
 💼 LinkedIn: linkedin.com/in/josuesantos
 
 💻 GitHub: github.com/JosueSantoss
-[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=JosueSantoss&langs_count=4&theme=synthwave)](https://github-stats-extended.vercel.app/api/top-langs?username=JosueSantoss&langs_count=4&theme=synthwave)
+
 "Building knowledge, writing code, and turning ideas into solutions." 🚀
